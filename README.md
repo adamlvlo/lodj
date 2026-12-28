@@ -7,9 +7,9 @@ Lodj is invite only for now. The website is [lodj.adammohammed.dev](https://lodj
 ## The rooms
 
 - **Living Room.** The group chat, with photos, videos, voice notes and GIFs.
-- **Shelf.** Films, shows, anime, manga, manhwa and games. Rate them out of five logs and talk about each one underneath.
+- **Shelf.** Films, shows, anime, manga, manhwa and games. Rate them out of five logs and talk about each one underneath. You can bring your list over from Trakt, Simkl or AniList.
 - **Attic.** The daft things people said, kept for good.
-- **Windows.** Photos that go together, like an old one next to the same view today.
+- **Windows.** A window with empty panes, and everyone fills one with a photo. There are 27 shapes, open for a day or a week.
 - **Questboard.** One small thing to do each day.
 
 <p align="center">
@@ -20,6 +20,8 @@ Lodj is invite only for now. The website is [lodj.adammohammed.dev](https://lodj
   <img src="pictures/rating.png" width="240" alt="One anime, with everyone's rating out of five logs">
 </p>
 <p align="center">
+  <img src="pictures/windows.png" width="240" alt="Windows, with photos in some panes and others still empty">
+  &nbsp;
   <img src="pictures/gifs.png" width="240" alt="Choosing a GIF">
 </p>
 
